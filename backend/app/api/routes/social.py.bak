@@ -1,0 +1,12 @@
+from fastapi import APIRouter
+
+router = APIRouter()
+
+# TODO: 实现社媒发布端点
+# @router.post("/publish")
+# async def publish_to_social():
+#     pass
+
+# @router.get("/accounts")
+# async def get_connected_accounts():
+#     pass
